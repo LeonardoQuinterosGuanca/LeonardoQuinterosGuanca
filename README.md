@@ -1,8 +1,9 @@
 <h1 align="center">Hola, soy Máximo 👋</h1>
-<h3 align="center">Desarrollador Web Frontend Junior · Salta, Argentina 🇦🇷</h3>
+<h3 align="center">Desarrollador Full Stack Junior · Trabajo remoto 🌎</h3>
 
 <p align="center">
   <a href="https://leonardoquinterosguanca.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://leonardoquinterosguanca.github.io/portfolio/cv.html"><img src="https://img.shields.io/badge/Ver_CV-111118?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Ver CV"></a>
   <a href="mailto:maximoleo30@icloud.com"><img src="https://img.shields.io/badge/Email-22D3EE?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
   <!-- 👉 LINKEDIN: cuando tengas tu perfil, sacá los signos de comentario y reemplazá la URL:
   <a href="https://www.linkedin.com/in/tu-perfil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -13,16 +14,16 @@
 
 ### 🙋‍♂️ Sobre mí
 
-Soy Máximo, desarrollador web frontend de Salta, Argentina. Me apasiona transformar ideas en experiencias web rápidas, cuidadas y fáciles de usar. Estoy en constante aprendizaje, construyendo proyectos reales y buscando mi primera oportunidad para sumar valor en un equipo de desarrollo.
+Soy Máximo, desarrollador full stack junior. Me apasiona transformar ideas en experiencias web rápidas, cuidadas y fáciles de usar. Colaboro en productos reales, desde la interfaz en React hasta la integración de APIs, y sigo aprendiendo cada día para sumar valor en un equipo de desarrollo.
 
-- 💼 Disponible para trabajo remoto, freelance o presencial en Salta
-- 🌱 Actualmente aprendiendo **React**
+- 💼 **Dos Nube Media** · Desarrollador Frontend (colaboración), 2024 – actualidad: frontend con React e integración y control de APIs en productos como MediQ y DentQ
+- 🌎 Disponible para trabajo remoto o freelance
 - ⚡ Me gustan las interfaces animadas, accesibles y bien cuidadas
 
 ### 🛠️ Tecnologías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,react,vscode,figma" alt="HTML, CSS, JavaScript, Git, GitHub, React, VS Code, Figma">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,git,github,npm,vscode,figma" alt="React, JavaScript, HTML, CSS, Git, GitHub, npm, VS Code, Figma">
 </p>
 
 ### 🚀 Proyectos
@@ -42,4 +43,4 @@ Soy Máximo, desarrollador web frontend de Salta, Argentina. Me apasiona transfo
 
 ---
 
-<p align="center">Hecho con ❤️ desde Salta</p>
+<p align="center">Hecho con ❤️ por Máximo</p>
