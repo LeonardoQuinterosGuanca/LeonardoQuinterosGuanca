@@ -32,6 +32,7 @@ Soy Máximo, desarrollador full stack junior. Me apasiona transformar ideas en e
 | Proyecto | Descripción | Links |
 |---|---|---|
 | 👤 **Portfolio** | Mi sitio personal con partículas en canvas, animaciones GSAP y modo claro/oscuro. | [Demo](https://leonardoquinterosguanca.github.io/portfolio/) · [Código](https://github.com/LeonardoQuinterosGuanca/portfolio) |
+| 🩺 **Turnia** | Turnos médicos full stack: Next.js, TypeScript, PostgreSQL, API REST, login OAuth y webhooks de pago firmados. | [Demo](https://turnia-8nc9.onrender.com/) · [Código](https://github.com/LeonardoQuinterosGuanca/turnia) |
 | 🍽️ **Sabores del Norte** | Landing para un restaurante salteño: menú filtrable, galería, carrusel táctil y reservas. | [Demo](https://leonardoquinterosguanca.github.io/sabores-del-norte/) · [Código](https://github.com/LeonardoQuinterosGuanca/sabores-del-norte) |
 | 🌤️ **Clima NOA** | App del clima con la API de Open-Meteo, autocompletado, geolocalización y gráfico SVG. | [Demo](https://leonardoquinterosguanca.github.io/clima-noa/) · [Código](https://github.com/LeonardoQuinterosGuanca/clima-noa) |
 | ✅ **TaskFlow** | Gestor de tareas con vista Kanban, drag and drop táctil, atajos de teclado y localStorage. | [Demo](https://leonardoquinterosguanca.github.io/task-flow/) · [Código](https://github.com/LeonardoQuinterosGuanca/task-flow) |
