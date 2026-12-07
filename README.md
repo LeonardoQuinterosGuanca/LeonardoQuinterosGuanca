@@ -16,14 +16,15 @@
 
 Soy Máximo, desarrollador full stack junior. Me apasiona transformar ideas en experiencias web rápidas, cuidadas y fáciles de usar. Colaboro en productos reales, desde la interfaz en React hasta la integración de APIs, y sigo aprendiendo cada día para sumar valor en un equipo de desarrollo.
 
-- 💼 **Dos Nube Media** · Desarrollador Frontend (colaboración), 2024 – actualidad: frontend con React e integración y control de APIs en productos como MediQ y DentQ
-- 🌎 Disponible para trabajo remoto o freelance
+- 💼 **Dos Nubes Media** · Desarrollador Frontend (colaboración), 2024 – actualidad: frontend con React e integración y control de APIs en productos como MediQ y DentQ
+- 🌎 Disponible para trabajo remoto: full time, part time o contractor
+- 🎓 Certificados de Coderhouse en Desarrollo Web y JavaScript
 - ⚡ Me gustan las interfaces animadas, accesibles y bien cuidadas
 
 ### 🛠️ Tecnologías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,git,github,npm,vscode,figma" alt="React, JavaScript, HTML, CSS, Git, GitHub, npm, VS Code, Figma">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,postgres,html,css,git,github" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, HTML, CSS, Git, GitHub">
 </p>
 
 ### 🚀 Proyectos
