@@ -24,7 +24,7 @@ Soy Máximo, desarrollador full stack junior. Me apasiona transformar ideas en e
 ### 🛠️ Tecnologías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,postgres,html,css,git,github" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, HTML, CSS, Git, GitHub">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,nestjs,postgres,redis,docker,githubactions,html,css,git,github" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, NestJS, PostgreSQL, Redis, Docker, GitHub Actions, HTML, CSS, Git, GitHub">
 </p>
 
 ### 🚀 Proyectos
@@ -32,6 +32,7 @@ Soy Máximo, desarrollador full stack junior. Me apasiona transformar ideas en e
 | Proyecto | Descripción | Links |
 |---|---|---|
 | 👤 **Portfolio** | Mi sitio personal con partículas en canvas, animaciones GSAP y modo claro/oscuro. | [Demo](https://leonardoquinterosguanca.github.io/portfolio/) · [Código](https://github.com/LeonardoQuinterosGuanca/portfolio) |
+| 🤖 **Atendía** | Asistente con IA para negocios: responde a sus clientes solo con la información de cada negocio y cita la fuente. NestJS multi-tenant, RAG con PostgreSQL + pgvector, colas con Redis, streaming, widget embebible, panel en Next.js con estadísticas, Docker y CI/CD. | [Demo](https://atendia-domj.onrender.com/) · [Código](https://github.com/LeonardoQuinterosGuanca/atendia) |
 | 🩺 **Turnia** | Turnos médicos full stack: Next.js, TypeScript, PostgreSQL, API REST, login OAuth y webhooks de pago firmados. Con **Lía**, recepcionista de IA que reserva turnos por voz (Gemini + ElevenLabs). | [Demo](https://turnia-8nc9.onrender.com/) · [Por voz](https://turnia-8nc9.onrender.com/voz) · [Código](https://github.com/LeonardoQuinterosGuanca/turnia) |
 | 🍽️ **Sabores del Norte** | Landing para un restaurante salteño: menú filtrable, galería, carrusel táctil y reservas. | [Demo](https://leonardoquinterosguanca.github.io/sabores-del-norte/) · [Código](https://github.com/LeonardoQuinterosGuanca/sabores-del-norte) |
 | 🌤️ **Clima NOA** | App del clima con la API de Open-Meteo, autocompletado, geolocalización y gráfico SVG. | [Demo](https://leonardoquinterosguanca.github.io/clima-noa/) · [Código](https://github.com/LeonardoQuinterosGuanca/clima-noa) |
